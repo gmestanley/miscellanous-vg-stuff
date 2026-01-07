@@ -19,7 +19,7 @@ Nezulator:
 Breaknes:	
 NO$NES:	
 VirtuaNES:	
-FCEUX:	
+FCEUX:					85/131 X4	Windows, (untested) macOS, Linux, BSD, Solaris, Web
 chibines:	
 Nintaco:	
 BeesNES:	
