@@ -1,0 +1,35 @@
+* = Official Nintendo emulator
+MarioNES:				3/125		Windows
+NES Classic Series:		4/125*		GameBoy Advance
+Nesticle:				5/125		MS-DOS
+ExciteBike 64:			5/125*		Nintendo 64
+Famtasia:				9/125		
+NESten:					9/125		
+Nintendo Wii U VC:		9/125*		Wii U
+Animal Crossing:		10/125*		Nintendo 64, GameCube, Wii
+NESSIM:					11/125
+NesCafe:				12/125
+JNes:					
+Nintendo 3DS VC:		17/125*		3DS
+UberNES:	
+My First Emulator:	
+MoarNES:	
+iNES:	
+Nezulator:	
+Breaknes:	
+NO$NES:	
+VirtuaNES:	
+FCEUX:					85/131 X?	Windows, (unknown) macOS, Linux, BSD, Solaris, Web
+chibines:	
+Nintaco:	
+BeesNES:	
+Nestopia:	
+NES Classic Edition:	94/125*		Linux
+Nintendulator:	
+puNES:	
+ares:	
+Neshawk:	
+Mesen:					???/??? X?	Windows, (unknown) macOS, Linux, BSD
+TriCNES:				
+
+NES Remix:				???/???		Wii U, 3DS
