@@ -1,4 +1,4 @@
 * = Official Nintendo emulator
 FCEUX:					85/131 X4	Windows, (untested) macOS, Linux, BSD, Solaris, Web
-Mesen:					91/131 X5	Windows, (untested) macOS, Linux, BSD
 NintendulatorNRS:		122/131		Windows
+Mesen:					124/131		Windows, (untested) macOS, Linux, BSD
