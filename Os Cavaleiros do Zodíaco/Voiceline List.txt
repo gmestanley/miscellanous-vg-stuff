@@ -1,0 +1,125 @@
+Arabic
+Special Techniques
+1: Bruising Ball!
+2: Big Dragon!
+3: Killing Shot!
+4: Red Roses!
+5: Spiders' Webs!
+6: Beam of Pain!
+7: 
+8: Narration (Ending)
+Descriptions
+9: Seiya
+10: Shiryu
+11: Hyoga
+12: Aphrodite
+13: Berenge
+14: Atlas
+15: Abel
+Voicelines:
+16: Seiya Intro (Leave Haleh or I will destroy you)
+17: Seiya Halfbattle Loss
+18: Seiya Halfbattle Win
+19:
+20: Seiya Win
+21: Shiryu Intro
+22: (Shiryu Halfbattle Loss)
+23: Shiryu Halfbattle Win
+24: (Shiryu Loss)
+25: Shiryu Win
+26:
+27:
+28: 
+29:
+30:
+31: Aphrodite Intro
+32: Aphrodite Halfbattle Loss
+33: Aphrodite Halfbattle Win
+34: Aphrodite Loss
+35:
+36: Berengue Intro
+37: Berengue Halfbattle Loss
+38: 
+39: Berengue Loss
+40:
+(I assume these are Atlas')
+41:
+42:
+43:
+44:
+45:
+
+English:
+46: How could it be... how could it be?!
+47: Meteor of Pegasus!
+48: Pursuit Dragon!
+49: Aurora Execution!
+50: Diabolic Roses!
+51: Silken Death Hair!
+52: Corona of Fire!
+53: Blazing Flame!
+
+Arabic
+(I assume these are Abel's)
+54:
+55:
+56:
+57:
+58:
+
+59: Narration (Intro)
+60: Narration (Prologue)
+61: Narration (Final Boss)
+
+English
+62: Face your fate!
+63: For Athena, I must!
+64: Meet the end yourself!
+65: No... I cannot!
+66: Now, die for your innocence!
+67: No! I should get the blessing of Abel!
+68: Your doom is finally sealed.
+69: Impossible... I should not be defeated by a human!
+70: Funny game... but it's over.
+71: How absurd... it could not happen.
+72: Just human being...
+
+--MATCHING ARABIC WITH ENGLISH
+AR 1: Bruising Ball!
+EN 46: Meteor of Pegasus!
+AR 2: Big Dragon!
+EN 47: Pursuit Dragon!
+AR 3: Killing Shot!
+EN 48: Aurora Execution!
+AR 4: Red Roses!
+EN 49: Diabolic Roses!
+AR 5: Spiders' Webs!
+EN 50: Silken Vector!
+AR 6: Beam of Pain!
+EN 51: Column of Fire!
+AR 7:
+EN 52: Blazing Flame!
+AR 24: (Shiryu Loss)
+EN 63: For Athena, I must!
+AR 25: Shiryu Win
+EN 62: Face your fate!
+AR 29: (Hyoga Loss)
+EN 65: No... I cannot!
+AR 30: (Hyoga Win)
+EN 64: Meet the end yourself!
+AR 34: Aphrodite Loss
+EN 67: No! I should get the blessing of Abel!
+AR 35: Aphrodite Win
+EN 66: Now, die for your innocence!
+AR 39: Berengue Loss
+EN 69: Impossible... I should not be defeated by a human!
+AR 40: (Berengue Win)
+EN 68: Your doom is finally sealed.
+AR 44: (Atlas Loss)
+EN 71: How absurd... it could not happen.
+AR 45: (Atlas Win)
+EN 70: Funny game... but it's over.
+AR 57: (Abel Loss)
+EN 46: How could it be... how could it be?!
+AR 58: (Abel Win)
+EN 72: Just human being...
